@@ -1,0 +1,14 @@
+{
+  "name": "sql_injection_test",
+  "version": "0.0.0",
+  "description": "sql_injection_test",
+  "main": "app.js",
+  "author": {
+    "name": ""
+  },
+  "devDependencies": {
+    "eslint": "^8.21.0"
+  },
+  "eslintConfig": {
+  }
+}

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35013.160
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9092AA53-FB77-4645-B42D-1CCCA6BD08BD}") = "sql_injection_test", "sql_injection_test\sql_injection_test.njsproj", "{FCAFC63D-E82B-4C7A-9A13-E5E0BEA8CC41}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FCAFC63D-E82B-4C7A-9A13-E5E0BEA8CC41}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FCAFC63D-E82B-4C7A-9A13-E5E0BEA8CC41}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FCAFC63D-E82B-4C7A-9A13-E5E0BEA8CC41}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FCAFC63D-E82B-4C7A-9A13-E5E0BEA8CC41}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {03204842-14D2-48F7-A90F-AE1A8140048E}
+	EndGlobalSection
+EndGlobal
